@@ -1,0 +1,105 @@
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+*.pem
+*.key
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+.venv/
+venv/
+ENV/
+.python-version
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Node.js / Next.js
+# ==============================
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# IDE & Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ==============================
+# Meeting Audio & Data
+# ==============================
+data/recordings/
+data/audio_chunks/
+data/transcripts/
+data/temp/
+data/cache/
+
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.webm
+
+# ==============================
+# AI Models & Weights
+# ==============================
+models/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Database & Local Storage
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==============================
+# Docker
+# ==============================
+docker-data/
+
+# ==============================
+# Misc
+# ==============================
+.DS_Store
+Thumbs.db
