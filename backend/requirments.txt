@@ -1,0 +1,20 @@
+ffmpeg-python
+
+# Speech-to-Text (Local Whisper)
+openai-whisper
+
+
+# LLM Orchestration - LangChain + Mistral
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+
+# RAG Pipeline
+chromadb
+langchain-chroma
+
+# Utilities
+python-dotenv
+requests
+fastapi[standard]
