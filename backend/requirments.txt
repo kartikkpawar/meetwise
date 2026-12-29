@@ -18,3 +18,8 @@ langchain-chroma
 python-dotenv
 requests
 fastapi[standard]
+sqlmodel
+nanoid
+alembic
+pydantic-settings 
+clerk-backend-api
