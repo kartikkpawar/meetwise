@@ -1,6 +1,7 @@
 import { UserButton } from "@clerk/nextjs";
 import { auth } from "@clerk/nextjs/server";
 import { Suspense } from "react";
+import { UserSync } from "./user-sync";
 
 async function DashboardContent() {
   await auth.protect();
@@ -40,6 +41,7 @@ async function DashboardContent() {
             </p>
             <p className="mt-2 break-all font-mono text-sm text-slate-700">{userId}</p>
           </div>
+          <UserSync />
         </section>
       </div>
     </main>
