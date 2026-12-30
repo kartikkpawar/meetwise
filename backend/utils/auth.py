@@ -5,14 +5,13 @@ from clerk_backend_api.security.types import RequestState
 from fastapi import Depends, HTTPException, Request
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
-from utils.config import Settings, get_settings
+from utils.config import settings
 
 http_bearer = HTTPBearer(auto_error=False)
 
 
 def require_auth(
     request: Request,
-    settings: Annotated[Settings, Depends(get_settings)],
     _creds: Annotated[HTTPAuthorizationCredentials | None, Depends(http_bearer)] = None,
 ) -> RequestState:
     state = authenticate_request(
