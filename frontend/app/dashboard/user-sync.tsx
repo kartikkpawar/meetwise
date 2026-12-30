@@ -36,7 +36,12 @@ export function UserSync() {
         });
 
         if (!response.ok) {
-          throw new Error(`User sync failed (${response.status})`);
+          const errorBody = await response.json().catch(() => null);
+          const detail =
+            typeof errorBody?.detail === "string"
+              ? errorBody.detail
+              : response.statusText;
+          throw new Error(`User sync failed (${response.status}): ${detail}`);
         }
 
         const user: SyncedUser = await response.json();
@@ -46,6 +51,9 @@ export function UserSync() {
         }
       } catch (error) {
         console.error("Meetwise user sync error:", error);
+        if (error instanceof Error && !cancelled) {
+          setStatus("error");
+        }
         if (!cancelled) setStatus("error");
       }
     }
