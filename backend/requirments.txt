@@ -23,3 +23,4 @@ nanoid
 alembic
 pydantic-settings 
 clerk-backend-api
+psycopg[binary]

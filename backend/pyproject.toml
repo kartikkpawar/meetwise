@@ -16,6 +16,7 @@ dependencies = [
     "langchain-ollama>=1.2.0",
     "nanoid>=2.0.0",
     "openai-whisper>=20250625",
+    "psycopg[binary]>=3.3.11",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.5",
     "requests>=2.34.2",

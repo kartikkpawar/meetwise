@@ -11,7 +11,7 @@ class Meeting(SQLModel, table=True):
     title: str
     meeting_url: str
     status: str = "scheduled"
-    user_id: str = Field(
+    user_id: int = Field(
       foreign_key="user.id"
     )
 
@@ -41,3 +41,4 @@ class User(SQLModel, table=True):
     created_at: datetime = Field(
         default_factory=lambda: datetime.now(timezone.utc)
     )
+    meetings: list["Meeting"] = Relationship(back_populates="user")
