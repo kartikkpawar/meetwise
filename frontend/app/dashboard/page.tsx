@@ -1,13 +1,10 @@
-import { auth, UserButton } from "@clerk/nextjs";
-import { redirect } from "next/navigation";
+import { UserButton } from "@clerk/nextjs";
+import { auth } from "@clerk/nextjs/server";
 import { Suspense } from "react";
 
 async function DashboardContent() {
+  await auth.protect();
   const { userId } = await auth();
-
-  if (!userId) {
-    redirect("/sign-in");
-  }
 
   return (
     <main className="min-h-screen bg-[#f6f7fb] px-6 py-10">
